@@ -31,5 +31,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const page = source.getPage(slug);
   if (!page) notFound();
-  return { title: page.data.title, description: page.data.description };
+  const canonical = page.url.endsWith('/') ? page.url : `${page.url}/`;
+  return {
+    title: page.data.title,
+    description: page.data.description,
+    alternates: { canonical },
+  };
 }

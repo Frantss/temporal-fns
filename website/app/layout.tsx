@@ -4,6 +4,7 @@ import { Provider } from './provider';
 import './global.css';
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://temporal-fns.frantss.uy'),
   title: { default: 'temporal-fns', template: '%s | temporal-fns' },
   description:
     'Date-fns-style utilities for Temporal. Installation, API examples, and behavior specifications.',
