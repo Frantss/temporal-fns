@@ -5,11 +5,11 @@
   "description": "Date-first utilities for Temporal values",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Frantss/temporal-fns.git"
+    "url": "git+https://source.tanstack.com/@frantss/temporal-fns.git"
   },
-  "homepage": "https://github.com/Frantss/temporal-fns#readme",
+  "homepage": "https://source.tanstack.com/@frantss/temporal-fns#readme",
   "bugs": {
-    "url": "https://github.com/Frantss/temporal-fns/issues"
+    "url": "https://source.tanstack.com/@frantss/temporal-fns/issues"
   },
   "publishConfig": {
     "access": "public",

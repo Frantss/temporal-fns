@@ -97,7 +97,7 @@ it('shows context and exact example rows before the secondary specification', ()
         children: [
           {
             type: 'link',
-            url: 'https://github.com/Frantss/temporal-fns/blob/main/test/features/intervals.feature#L5',
+            url: 'https://source.tanstack.com/@frantss/temporal-fns/blob/main/test/features/intervals.feature#L5',
             children: [{ value: 'View source' }],
           },
         ],

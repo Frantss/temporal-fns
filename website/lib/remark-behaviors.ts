@@ -166,7 +166,7 @@ function loadBehaviors(featuresDirectory: string, addDependency?: (file: string)
       behaviors.set(id, {
         scenario,
         background,
-        source: `https://github.com/Frantss/temporal-fns/blob/main/test/features/${file}#L${scenario.location.line}`,
+        source: `https://source.tanstack.com/@frantss/temporal-fns/blob/main/test/features/${file}#L${scenario.location.line}`,
       });
     }
   }
