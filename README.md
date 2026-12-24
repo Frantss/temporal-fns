@@ -71,7 +71,7 @@ API pages use fenced `behaviors` blocks containing case IDs, one per line. The d
 
 The Next.js site remains a static export with directory-index URLs. Cloudflare Workers Static Assets serves `website/out/`, including the exported `/api/search` index and the generated `404.html`. There is no Next.js server or origin proxy. The build copies the export into portable Build Output at `website/.cloudflare/output/v0/`.
 
-Hosting commands require Node.js 24.22.0 or later in the 24.x series, or another version supported by the pinned `cf` CLI. The library's `.node-version` predates this CLI requirement.
+The Node version in [`.node-version`](.node-version) supports both native Temporal and the pinned `cf` CLI.
 
 From the repository root, build and preview the exported site in the Workers runtime:
 
