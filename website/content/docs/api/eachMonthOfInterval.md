@@ -25,4 +25,12 @@ eachMonthOfInterval({
 
 Related: [startOfMonth](./startOfMonth.md), [eachWeekOfInterval](./eachWeekOfInterval.md), [isSameMonth](./isSameMonth.md).
 
-Behaviors: [SEQ-004: Month sequences enumerate starts across year boundaries](https://github.com/Frantss/temporal-fns/blob/main/test/features/sequences.feature#L35); [SEQ-005: Month-only endpoints remain month-only values](https://github.com/Frantss/temporal-fns/blob/main/test/features/sequences.feature#L45); [SEQ-022: A missing first containing period is not silently clipped](https://github.com/Frantss/temporal-fns/blob/main/test/features/sequences.feature#L221); [SEQ-027: Month-only iteration at the lower bound does not require a complete date](https://github.com/Frantss/temporal-fns/blob/main/test/features/sequences.feature#L267); [SEQ-028: Zoned week and month sequences advance by local calendar units across a fold](https://github.com/Frantss/temporal-fns/blob/main/test/features/sequences.feature#L275).
+## Behaviors
+
+```behaviors
+SEQ-004
+SEQ-005
+SEQ-022
+SEQ-027
+SEQ-028
+```

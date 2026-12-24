@@ -26,4 +26,13 @@ format(date, 'HH:mm'); // throws RangeError
 
 Related: [parse](./parse.md), [formatRelative](./formatRelative.md), [formatDuration](./formatDuration.md).
 
-Behaviors: [FMT-001: Numeric tokens retain their distinct meanings](https://github.com/Frantss/temporal-fns/blob/main/test/features/formatting.feature#L6); [FMT-005: Partial values expose only the information they contain](https://github.com/Frantss/temporal-fns/blob/main/test/features/formatting.feature#L57); [FMT-008: Instant formatting requires a viewing zone](https://github.com/Frantss/temporal-fns/blob/main/test/features/formatting.feature#L99); [FMT-012: Locale selects grammatical text labels](https://github.com/Frantss/temporal-fns/blob/main/test/features/formatting.feature#L138); [FMT-015: Offset tokens intentionally discard historical offset seconds](https://github.com/Frantss/temporal-fns/blob/main/test/features/formatting.feature#L169); [FMT-006: Missing fields cannot be invented by formatting](https://github.com/Frantss/temporal-fns/blob/main/test/features/formatting.feature#L68).
+## Behaviors
+
+```behaviors
+FMT-001
+FMT-005
+FMT-008
+FMT-012
+FMT-015
+FMT-006
+```

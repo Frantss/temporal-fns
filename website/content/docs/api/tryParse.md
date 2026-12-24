@@ -26,4 +26,11 @@ tryParse('2026', 'YYYY', reference); // throws RangeError
 
 Related: [parse](./parse.md), [isMatch](./isMatch.md), [tryParseDuration](./tryParseDuration.md).
 
-Behaviors: [PAR-003: tryParse returns an error-first success tuple](https://github.com/Frantss/temporal-fns/blob/main/test/features/parsing.feature#L43); [PAR-004: Impossible or incomplete input has the same failure across parser variants](https://github.com/Frantss/temporal-fns/blob/main/test/features/parsing.feature#L51); [PAR-009: Configuration failures still throw from all parser variants](https://github.com/Frantss/temporal-fns/blob/main/test/features/parsing.feature#L127); [PAR-027: Non-text primary arguments are not ordinary parse failures](https://github.com/Frantss/temporal-fns/blob/main/test/features/parsing.feature#L332).
+## Behaviors
+
+```behaviors
+PAR-003
+PAR-004
+PAR-009
+PAR-027
+```

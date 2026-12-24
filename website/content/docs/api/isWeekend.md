@@ -19,4 +19,10 @@ isWeekend(Temporal.PlainDate.from('2026-10-24'), { weekendDays: [] }); // => fal
 
 Related: [isBusinessDay](./isBusinessDay.md), [eachWeekendOfInterval](./eachWeekendOfInterval.md), [addBusinessDays](./addBusinessDays.md).
 
-Behaviors: [BUS-004: Weekend and business predicates are exact inverses](https://github.com/Frantss/temporal-fns/blob/main/test/features/business-days.feature#L46); [BUS-016: Weekend predicates use the value's own local date](https://github.com/Frantss/temporal-fns/blob/main/test/features/business-days.feature#L173); [BUS-017: All weekend consumers validate a configuration with no working day](https://github.com/Frantss/temporal-fns/blob/main/test/features/business-days.feature#L183).
+## Behaviors
+
+```behaviors
+BUS-004
+BUS-016
+BUS-017
+```

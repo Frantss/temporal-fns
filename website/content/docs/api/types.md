@@ -26,7 +26,18 @@ This setup supplies global types for the examples below. It does not replace the
 
 These unions describe available information, not permission to mix kinds within one call. A collection or pair must have one concrete kind. Each function's entry lists its supported subset.
 
-Behavior: [supported and rejected kinds](https://github.com/Frantss/temporal-fns/blob/main/test/features/type-coverage.feature), [declaration constraints](https://github.com/Frantss/temporal-fns/blob/main/test/features/declarations.feature).
+```behaviors
+TYPE-001
+TYPE-002
+TS-001
+TS-002
+TS-003
+TS-004
+TS-005
+TS-006
+TS-007
+TS-008
+```
 
 ```ts
 import type { CalendarValue, Formattable, TemporalValue } from '@frantss/temporal-fns';
@@ -46,7 +57,21 @@ duration.toString(); // => 'PT1H'
 | `Interval<T extends OrderedValue>`      | `{ start: T; end: T }`; same-kind endpoints in ascending order   | [isWithinInterval](./isWithinInterval.md), [eachDayOfInterval](./eachDayOfInterval.md) |
 | `TryResult<T, E extends Error = Error>` | Readonly `[null, T] \| [E, null]`, labeled `error` then `result` | [tryParse](./tryParse.md), [tryParseDuration](./tryParseDuration.md)                   |
 
-Behavior: [interval validity](https://github.com/Frantss/temporal-fns/blob/main/test/features/intervals.feature), [tuple narrowing and readonly declarations](https://github.com/Frantss/temporal-fns/blob/main/test/features/declarations.feature#L79).
+```behaviors
+INT-001
+INT-002
+INT-003
+INT-004
+INT-005
+INT-006
+INT-007
+INT-008
+INT-009
+INT-010
+INT-011
+INT-012
+TS-004
+```
 
 ```ts
 import { isWithinInterval, tryParse } from '@frantss/temporal-fns';
@@ -84,7 +109,40 @@ failure[1]; // => null
 | `BusinessDayDifferenceOptions` | `BusinessDayOptions` plus optional `timeZone`; only applicable to zoned inputs            | [differenceInBusinessDays](./differenceInBusinessDays.md)                                      |
 | `StepOptions`                  | `step?: number`, default `1`; a positive safe integer                                     | [eachDayOfInterval](./eachDayOfInterval.md), [eachMinuteOfInterval](./eachMinuteOfInterval.md) |
 
-Behavior: [week rules](https://github.com/Frantss/temporal-fns/blob/main/test/features/calendar-queries.feature), [weekend configuration](https://github.com/Frantss/temporal-fns/blob/main/test/features/business-days.feature), [step validation](https://github.com/Frantss/temporal-fns/blob/main/test/features/sequences.feature#L167).
+```behaviors
+CAL-001
+CAL-002
+CAL-003
+CAL-004
+CAL-005
+CAL-006
+CAL-007
+CAL-008
+CAL-009
+CAL-010
+CAL-011
+CAL-012
+CAL-013
+CAL-014
+BUS-001
+BUS-002
+BUS-003
+BUS-004
+BUS-005
+BUS-006
+BUS-007
+BUS-008
+BUS-009
+BUS-010
+BUS-011
+BUS-012
+BUS-013
+BUS-014
+BUS-015
+BUS-016
+BUS-017
+SEQ-017
+```
 
 ```ts
 import { addBusinessDays, getWeek, getWeekYear } from '@frantss/temporal-fns';
@@ -110,7 +168,11 @@ addBusinessDays(Temporal.PlainDate.from('2026-10-22'), 1, fridaySaturday).toStri
 
 The exported option interfaces are building blocks. Function overloads require or exclude `timeZone` according to the input kind; an option interface alone does not override those constraints.
 
-Behavior: [viewing zones](https://github.com/Frantss/temporal-fns/blob/main/test/features/formatting.feature#L99), [parsing zones and disambiguation](https://github.com/Frantss/temporal-fns/blob/main/test/features/parsing.feature#L169), [required context in TypeScript](https://github.com/Frantss/temporal-fns/blob/main/test/features/declarations.feature#L27).
+```behaviors
+FMT-008
+PAR-012
+TS-002
+```
 
 ```ts
 import { format, parse } from '@frantss/temporal-fns';
@@ -134,7 +196,55 @@ parse('2026-11-01 01:30', 'yyyy-MM-dd HH:mm', reference, policy).offset; // => '
 
 Strict distance units are singular `second`, `minute`, `hour`, `day`, `month`, or `year`. Rounding methods are `floor`, `ceil`, `round`, or `trunc`. Duration formatting selects components without converting them; strict distance computes a total in one unit.
 
-Behavior: [relative options](https://github.com/Frantss/temporal-fns/blob/main/test/features/relative-descriptions.feature), [duration selection and validation](https://github.com/Frantss/temporal-fns/blob/main/test/features/durations.feature).
+```behaviors
+REL-001
+REL-002
+REL-003
+REL-004
+REL-005
+REL-006
+REL-007
+REL-008
+REL-009
+REL-010
+REL-011
+REL-012
+REL-013
+REL-014
+REL-015
+REL-016
+REL-017
+REL-018
+REL-019
+REL-020
+REL-021
+REL-022
+REL-023
+REL-024
+REL-025
+REL-026
+REL-027
+REL-028
+REL-029
+REL-030
+DUR-001
+DUR-002
+DUR-003
+DUR-004
+DUR-005
+DUR-006
+DUR-007
+DUR-008
+DUR-009
+DUR-010
+DUR-011
+DUR-012
+DUR-013
+DUR-014
+DUR-015
+DUR-016
+DUR-017
+```
 
 ```ts
 import { formatDistanceStrict, formatDuration } from '@frantss/temporal-fns';
@@ -156,7 +266,10 @@ formatDuration(Temporal.Duration.from('PT1H'), selected); // => '1 hour 0 minute
 Use the exported `Temporal` namespace in type annotations. Create runtime values using the global `Temporal` provided by your runtime or the [installation setup](/docs#install).
 
 Related: [value types](#value-types), [interval and result types](#interval-and-result-types).
-Behavior: [imports do not install Temporal](https://github.com/Frantss/temporal-fns/blob/main/test/features/contracts.feature#L5).
+
+```behaviors
+CON-001
+```
 
 ```ts
 import { format } from '@frantss/temporal-fns';

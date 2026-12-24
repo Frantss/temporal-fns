@@ -25,4 +25,11 @@ closestIndexTo(target, []); // => undefined
 
 Related: [closestTo](./closestTo.md), [min](./min.md), [max](./max.md).
 
-Behaviors: [SEL-002: Closest selection uses the first occurrence in a distance tie](https://github.com/Frantss/temporal-fns/blob/main/test/features/collections.feature#L23); [SEL-003: Empty collections return undefined](https://github.com/Frantss/temporal-fns/blob/main/test/features/collections.feature#L41); [SEL-010: Mixed kinds are rejected throughout a collection](https://github.com/Frantss/temporal-fns/blob/main/test/features/collections.feature#L103); [SEL-006: Closest exact instants retain nanosecond differences](https://github.com/Frantss/temporal-fns/blob/main/test/features/collections.feature#L73).
+## Behaviors
+
+```behaviors
+SEL-002
+SEL-003
+SEL-010
+SEL-006
+```

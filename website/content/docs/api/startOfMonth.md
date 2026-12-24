@@ -18,4 +18,10 @@ startOfMonth(Temporal.PlainDate.from('-271821-04-19')); // throws RangeError
 
 Related: [endOfMonth](./endOfMonth.md), [eachMonthOfInterval](./eachMonthOfInterval.md), [isSameMonth](./isSameMonth.md).
 
-Behaviors: [BND-001: Plain date boundaries return complete dates](https://github.com/Frantss/temporal-fns/blob/main/test/features/boundaries.feature#L5); [BND-002: Plain date-time boundaries retain nanosecond endpoint precision](https://github.com/Frantss/temporal-fns/blob/main/test/features/boundaries.feature#L23); [BND-013: Unavailable required boundaries are rejected rather than clipped](https://github.com/Frantss/temporal-fns/blob/main/test/features/boundaries.feature#L155).
+## Behaviors
+
+```behaviors
+BND-001
+BND-002
+BND-013
+```

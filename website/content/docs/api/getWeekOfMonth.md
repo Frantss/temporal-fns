@@ -19,4 +19,9 @@ getWeekOfMonth(Temporal.PlainDate.from('2026-05-31'), { weekStartsOn: 1 }); // =
 
 Related: [getWeeksInMonth](./getWeeksInMonth.md), [getWeek](./getWeek.md), [eachWeekOfInterval](./eachWeekOfInterval.md).
 
-Behaviors: [CAL-008: Week-of-month counts intersecting grid rows](https://github.com/Frantss/temporal-fns/blob/main/test/features/calendar-queries.feature#L99); [CAL-013: Every week-grid query validates its weekday boundary](https://github.com/Frantss/temporal-fns/blob/main/test/features/calendar-queries.feature#L155).
+## Behaviors
+
+```behaviors
+CAL-008
+CAL-013
+```

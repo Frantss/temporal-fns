@@ -23,4 +23,11 @@ tryParseDuration('   ')[0] instanceof RangeError; // => true
 
 Related: [parseDuration](./parseDuration.md), [formatDuration](./formatDuration.md), [tryParse](./tryParse.md).
 
-Behaviors: [DUR-007: tryParseDuration returns a discriminated success tuple](https://github.com/Frantss/temporal-fns/blob/main/test/features/durations.feature#L95); [DUR-008: Invalid duration text fails consistently](https://github.com/Frantss/temporal-fns/blob/main/test/features/durations.feature#L101); [DUR-015: Whitespace-only text has no duration component](https://github.com/Frantss/temporal-fns/blob/main/test/features/durations.feature#L188); [DUR-017: A try parser does not convert non-text programmer errors into input failures](https://github.com/Frantss/temporal-fns/blob/main/test/features/durations.feature#L208).
+## Behaviors
+
+```behaviors
+DUR-007
+DUR-008
+DUR-015
+DUR-017
+```

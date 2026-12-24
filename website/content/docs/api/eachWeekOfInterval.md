@@ -22,4 +22,12 @@ eachWeekOfInterval(interval, { weekStartsOn: 1, step: 2 }).map((value) => value.
 
 Related: [startOfWeek](./startOfWeek.md), [eachDayOfInterval](./eachDayOfInterval.md), [getWeeksInMonth](./getWeeksInMonth.md).
 
-Behaviors: [SEQ-003: Week sequences enumerate containing weeks with the selected start](https://github.com/Frantss/temporal-fns/blob/main/test/features/sequences.feature#L24); [SEQ-018: Zoned sequences require matching endpoint zones](https://github.com/Frantss/temporal-fns/blob/main/test/features/sequences.feature#L182); [SEQ-021: Sequence configuration shares the week and weekend constraints](https://github.com/Frantss/temporal-fns/blob/main/test/features/sequences.feature#L209); [SEQ-022: A missing first containing period is not silently clipped](https://github.com/Frantss/temporal-fns/blob/main/test/features/sequences.feature#L221); [SEQ-028: Zoned week and month sequences advance by local calendar units across a fold](https://github.com/Frantss/temporal-fns/blob/main/test/features/sequences.feature#L275).
+## Behaviors
+
+```behaviors
+SEQ-003
+SEQ-018
+SEQ-021
+SEQ-022
+SEQ-028
+```

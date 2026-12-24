@@ -26,4 +26,13 @@ addBusinessDays(zoned, 1).toString(); // => '2026-03-09T12:00:00-04:00[America/N
 
 Related: [subBusinessDays](./subBusinessDays.md), [differenceInBusinessDays](./differenceInBusinessDays.md), [isBusinessDay](./isBusinessDay.md).
 
-Behaviors: [BUS-001: Business-day addition counts dates reached after moving](https://github.com/Frantss/temporal-fns/blob/main/test/features/business-days.feature#L5); [BUS-002: Zero preserves the original object even on a weekend](https://github.com/Frantss/temporal-fns/blob/main/test/features/business-days.feature#L22); [BUS-003: Configurable weekends affect arithmetic and are independent of week starts](https://github.com/Frantss/temporal-fns/blob/main/test/features/business-days.feature#L32); [BUS-007: Zoned arithmetic preserves local clock fields across DST](https://github.com/Frantss/temporal-fns/blob/main/test/features/business-days.feature#L83); [BUS-009: Entirely skipped dates are never counted as working dates](https://github.com/Frantss/temporal-fns/blob/main/test/features/business-days.feature#L96); [BUS-015: Business-day amounts cannot lose integer precision](https://github.com/Frantss/temporal-fns/blob/main/test/features/business-days.feature#L161).
+## Behaviors
+
+```behaviors
+BUS-001
+BUS-002
+BUS-003
+BUS-007
+BUS-009
+BUS-015
+```

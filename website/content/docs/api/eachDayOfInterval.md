@@ -25,4 +25,13 @@ eachDayOfInterval({
 
 Related: [eachWeekendOfInterval](./eachWeekendOfInterval.md), [eachWeekOfInterval](./eachWeekOfInterval.md), [endOfDay](./endOfDay.md).
 
-Behaviors: [SEQ-001: Date steps include the endpoint only when reached by the configured step](https://github.com/Frantss/temporal-fns/blob/main/test/features/sequences.feature#L5); [SEQ-002: Date-time day sequences begin at each containing day's start](https://github.com/Frantss/temporal-fns/blob/main/test/features/sequences.feature#L17); [SEQ-013: Zoned day starts honor a skipped midnight](https://github.com/Frantss/temporal-fns/blob/main/test/features/sequences.feature#L124); [SEQ-014: Calendar day sequences omit dates that never occurred](https://github.com/Frantss/temporal-fns/blob/main/test/features/sequences.feature#L131); [SEQ-019: A day sequence terminates after the last representable date](https://github.com/Frantss/temporal-fns/blob/main/test/features/sequences.feature#L196); [SEQ-023: Day enumeration retains leap day](https://github.com/Frantss/temporal-fns/blob/main/test/features/sequences.feature#L232).
+## Behaviors
+
+```behaviors
+SEQ-001
+SEQ-002
+SEQ-013
+SEQ-014
+SEQ-019
+SEQ-023
+```

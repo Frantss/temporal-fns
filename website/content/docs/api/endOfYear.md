@@ -18,4 +18,11 @@ endOfYear(Temporal.PlainDateTime.from('2026-10-23T14:30')).toString(); // => '20
 
 Related: [startOfYear](./startOfYear.md), [isSameYear](./isSameYear.md), [endOfQuarter](./endOfQuarter.md).
 
-Behaviors: [BND-001: Plain date boundaries return complete dates](https://github.com/Frantss/temporal-fns/blob/main/test/features/boundaries.feature#L5); [BND-002: Plain date-time boundaries retain nanosecond endpoint precision](https://github.com/Frantss/temporal-fns/blob/main/test/features/boundaries.feature#L23); [BND-005: Year-month boundaries return months rather than invent days](https://github.com/Frantss/temporal-fns/blob/main/test/features/boundaries.feature#L72); [BND-013: Unavailable required boundaries are rejected rather than clipped](https://github.com/Frantss/temporal-fns/blob/main/test/features/boundaries.feature#L155).
+## Behaviors
+
+```behaviors
+BND-001
+BND-002
+BND-005
+BND-013
+```

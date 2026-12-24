@@ -33,4 +33,15 @@ parse('2026-11-01 01:30', 'yyyy-MM-dd HH:mm', zoned, {
 
 Related: [tryParse](./tryParse.md), [isMatch](./isMatch.md), [format](./format.md).
 
-Behaviors: [PAR-001: Parsing preserves the reference kind](https://github.com/Frantss/temporal-fns/blob/main/test/features/parsing.feature#L5); [PAR-002: Omitted higher fields come from the reference and lower fields reset](https://github.com/Frantss/temporal-fns/blob/main/test/features/parsing.feature#L23); [PAR-004: Impossible or incomplete input has the same failure across parser variants](https://github.com/Frantss/temporal-fns/blob/main/test/features/parsing.feature#L51); [PAR-012: Zone options follow the reference kind](https://github.com/Frantss/temporal-fns/blob/main/test/features/parsing.feature#L169); [PAR-013: Fold disambiguation selects an occurrence in the reference zone](https://github.com/Frantss/temporal-fns/blob/main/test/features/parsing.feature#L182); [PAR-016: An input offset determines the instant without requiring agreement with the reference zone](https://github.com/Frantss/temporal-fns/blob/main/test/features/parsing.feature#L217); [PAR-018: A complete literal match retains all reference fields](https://github.com/Frantss/temporal-fns/blob/main/test/features/parsing.feature#L231); [PAR-011: An instant reference supplies fields in the explicit viewing zone](https://github.com/Frantss/temporal-fns/blob/main/test/features/parsing.feature#L153).
+## Behaviors
+
+```behaviors
+PAR-001
+PAR-002
+PAR-004
+PAR-012
+PAR-013
+PAR-016
+PAR-018
+PAR-011
+```

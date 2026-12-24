@@ -30,4 +30,12 @@ areIntervalsOverlapping({ start: point, end: point }, { start: point, end: point
 
 Related: [isWithinInterval](./isWithinInterval.md), [clamp](./clamp.md), [isSameDay](./isSameDay.md).
 
-Behaviors: [INT-003: Overlap distinguishes disjoint, contained and touching intervals](https://github.com/Frantss/temporal-fns/blob/main/test/features/intervals.feature#L32); [INT-004: Point intervals overlap only when strictly inside or explicitly included](https://github.com/Frantss/temporal-fns/blob/main/test/features/intervals.feature#L52); [INT-005: Two equal point intervals meet at an endpoint](https://github.com/Frantss/temporal-fns/blob/main/test/features/intervals.feature#L70); [INT-007: Reversed intervals are invalid for every interval query](https://github.com/Frantss/temporal-fns/blob/main/test/features/intervals.feature#L89); [INT-011: Inclusion is a boolean option](https://github.com/Frantss/temporal-fns/blob/main/test/features/intervals.feature#L135).
+## Behaviors
+
+```behaviors
+INT-003
+INT-004
+INT-005
+INT-007
+INT-011
+```

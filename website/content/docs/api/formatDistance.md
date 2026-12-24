@@ -22,4 +22,12 @@ formatDistance(base.subtract({ days: 2 }), base, { addSuffix: true }); // => '2 
 
 Related: [formatDistanceStrict](./formatDistanceStrict.md), [formatDistanceToNow](./formatDistanceToNow.md), [formatRelative](./formatRelative.md).
 
-Behaviors: [REL-001: Approximate phrases change at documented lower-inclusive thresholds](https://github.com/Frantss/temporal-fns/blob/main/test/features/relative-descriptions.feature#L5); [REL-002: includeSeconds refines only the first ninety seconds](https://github.com/Frantss/temporal-fns/blob/main/test/features/relative-descriptions.feature#L35); [REL-003: Suffixes describe value relative to base](https://github.com/Frantss/temporal-fns/blob/main/test/features/relative-descriptions.feature#L57); [REL-014: Relative pair zones follow the calendar comparison rules](https://github.com/Frantss/temporal-fns/blob/main/test/features/relative-descriptions.feature#L204); [RNG-004: Plain date-times preserve their range and kind without an invented zone](https://github.com/Frantss/temporal-fns/blob/main/test/features/relative-range.feature#L48).
+## Behaviors
+
+```behaviors
+REL-001
+REL-002
+REL-003
+REL-014
+RNG-004
+```

@@ -24,4 +24,12 @@ isWithinInterval(month, { start: month, end: month }); // => true
 
 Related: [clamp](./clamp.md), [areIntervalsOverlapping](./areIntervalsOverlapping.md), [eachDayOfInterval](./eachDayOfInterval.md).
 
-Behaviors: [INT-001: Membership includes both endpoints](https://github.com/Frantss/temporal-fns/blob/main/test/features/intervals.feature#L5); [INT-006: Point membership and clamping still use closed endpoints](https://github.com/Frantss/temporal-fns/blob/main/test/features/intervals.feature#L80); [INT-008: Month-only intervals use inclusive month endpoints](https://github.com/Frantss/temporal-fns/blob/main/test/features/intervals.feature#L102); [INT-009: Zoned interval membership compares exact instants across different zones](https://github.com/Frantss/temporal-fns/blob/main/test/features/intervals.feature#L115); [INT-007: Reversed intervals are invalid for every interval query](https://github.com/Frantss/temporal-fns/blob/main/test/features/intervals.feature#L89).
+## Behaviors
+
+```behaviors
+INT-001
+INT-006
+INT-008
+INT-009
+INT-007
+```

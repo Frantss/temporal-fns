@@ -27,4 +27,13 @@ formatDistanceStrict(zoned.add({ days: 1 }), zoned, { unit: 'hour' }); // => '23
 
 Related: [formatDistance](./formatDistance.md), [formatDistanceToNowStrict](./formatDistanceToNowStrict.md), [formatDuration](./formatDuration.md).
 
-Behaviors: [REL-004: Strict default units are chosen before rounding](https://github.com/Frantss/temporal-fns/blob/main/test/features/relative-descriptions.feature#L73); [REL-005: Strict rounding applies to the absolute magnitude](https://github.com/Frantss/temporal-fns/blob/main/test/features/relative-descriptions.feature#L92); [REL-007: Months and years use constrained calendar anniversaries](https://github.com/Frantss/temporal-fns/blob/main/test/features/relative-descriptions.feature#L124); [REL-008: Zoned days and elapsed hours carry different meanings across DST](https://github.com/Frantss/temporal-fns/blob/main/test/features/relative-descriptions.feature#L135); [REL-029: Rounding to zero does not erase the actual suffix direction](https://github.com/Frantss/temporal-fns/blob/main/test/features/relative-descriptions.feature#L377); [RNG-012: A failing original-year named-zone total retains its native error](https://github.com/Frantss/temporal-fns/blob/main/test/features/relative-range.feature#L145).
+## Behaviors
+
+```behaviors
+REL-004
+REL-005
+REL-007
+REL-008
+REL-029
+RNG-012
+```

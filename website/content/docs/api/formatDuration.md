@@ -28,4 +28,11 @@ formatDuration(Temporal.Duration.from('PT0S'), {
 
 Related: [parseDuration](./parseDuration.md), [tryParseDuration](./tryParseDuration.md), [formatDistanceStrict](./formatDistanceStrict.md).
 
-Behaviors: [DUR-001: Default formatting uses all nonzero components in descending order](https://github.com/Frantss/temporal-fns/blob/main/test/features/durations.feature#L5); [DUR-002: Selection, ordering, zero fields and delimiters are caller controlled](https://github.com/Frantss/temporal-fns/blob/main/test/features/durations.feature#L14); [DUR-003: Zero and negative output have explicit spelling](https://github.com/Frantss/temporal-fns/blob/main/test/features/durations.feature#L29); [DUR-011: Invalid formatting configuration throws](https://github.com/Frantss/temporal-fns/blob/main/test/features/durations.feature#L146).
+## Behaviors
+
+```behaviors
+DUR-001
+DUR-002
+DUR-003
+DUR-011
+```

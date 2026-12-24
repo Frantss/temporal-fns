@@ -20,4 +20,11 @@ isSameWeek(Temporal.PlainDate.from('2025-12-31'), Temporal.PlainDate.from('2026-
 
 Related: [isSameISOWeek](./isSameISOWeek.md), [startOfWeek](./startOfWeek.md), [getWeek](./getWeek.md).
 
-Behaviors: [CMP-001: Period equality checks the period and its year](https://github.com/Frantss/temporal-fns/blob/main/test/features/comparisons.feature#L5); [CMP-003: Week equality crosses a calendar-year boundary](https://github.com/Frantss/temporal-fns/blob/main/test/features/comparisons.feature#L41); [CMP-005: Custom week starts change equality at the chosen boundary](https://github.com/Frantss/temporal-fns/blob/main/test/features/comparisons.feature#L58); [CMP-010: Week equality can be decided without constructing an unavailable start](https://github.com/Frantss/temporal-fns/blob/main/test/features/comparisons.feature#L152).
+## Behaviors
+
+```behaviors
+CMP-001
+CMP-003
+CMP-005
+CMP-010
+```

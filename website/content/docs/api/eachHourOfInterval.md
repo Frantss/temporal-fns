@@ -33,4 +33,12 @@ eachHourOfInterval({
 
 Related: [eachMinuteOfInterval](./eachMinuteOfInterval.md), [eachDayOfInterval](./eachDayOfInterval.md), [isWithinInterval](./isWithinInterval.md).
 
-Behaviors: [SEQ-007: Hour and minute sequences floor the first value](https://github.com/Frantss/temporal-fns/blob/main/test/features/sequences.feature#L68); [SEQ-008: Clock-only sequences stop before midnight wrapping even for oversized steps](https://github.com/Frantss/temporal-fns/blob/main/test/features/sequences.feature#L80); [SEQ-009: Date-time clock sequences can cross midnight](https://github.com/Frantss/temporal-fns/blob/main/test/features/sequences.feature#L92); [SEQ-010: Zoned hour steps skip a spring gap using elapsed hours](https://github.com/Frantss/temporal-fns/blob/main/test/features/sequences.feature#L102); [SEQ-011: Zoned hour steps retain both occurrences in a fold](https://github.com/Frantss/temporal-fns/blob/main/test/features/sequences.feature#L110).
+## Behaviors
+
+```behaviors
+SEQ-007
+SEQ-008
+SEQ-009
+SEQ-010
+SEQ-011
+```

@@ -23,4 +23,11 @@ isSameDay(a, b, { timeZone: 'America/Montevideo' }); // => false
 
 Related: [isSameWeek](./isSameWeek.md), [formatRelative](./formatRelative.md), [isWithinInterval](./isWithinInterval.md).
 
-Behaviors: [CMP-001: Period equality checks the period and its year](https://github.com/Frantss/temporal-fns/blob/main/test/features/comparisons.feature#L5); [CMP-002: Plain date-time comparisons ignore clocks](https://github.com/Frantss/temporal-fns/blob/main/test/features/comparisons.feature#L27); [CMP-007: Instant comparisons use the supplied zone](https://github.com/Frantss/temporal-fns/blob/main/test/features/comparisons.feature#L111); [CMP-008: Different zoned inputs require a common viewing zone](https://github.com/Frantss/temporal-fns/blob/main/test/features/comparisons.feature#L121).
+## Behaviors
+
+```behaviors
+CMP-001
+CMP-002
+CMP-007
+CMP-008
+```

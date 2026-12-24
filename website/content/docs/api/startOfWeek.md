@@ -19,4 +19,11 @@ startOfWeek(Temporal.PlainDateTime.from('2026-10-23T14:30')).toString(); // => '
 
 Related: [endOfWeek](./endOfWeek.md), [startOfISOWeek](./startOfISOWeek.md), [eachWeekOfInterval](./eachWeekOfInterval.md).
 
-Behaviors: [BND-001: Plain date boundaries return complete dates](https://github.com/Frantss/temporal-fns/blob/main/test/features/boundaries.feature#L5); [BND-002: Plain date-time boundaries retain nanosecond endpoint precision](https://github.com/Frantss/temporal-fns/blob/main/test/features/boundaries.feature#L23); [BND-003: Week configuration changes starts and ends together](https://github.com/Frantss/temporal-fns/blob/main/test/features/boundaries.feature#L42); [BND-008: A skipped midnight produces the earliest valid start](https://github.com/Frantss/temporal-fns/blob/main/test/features/boundaries.feature#L109).
+## Behaviors
+
+```behaviors
+BND-001
+BND-002
+BND-003
+BND-008
+```

@@ -1,2 +1,220 @@
 @import 'tailwindcss';
 @import '@frantss/fumadocs-theme/styles.css';
+
+.behavior {
+  margin-block: 0;
+  border-bottom: 1px solid var(--color-fd-border);
+  font-family: system-ui, sans-serif;
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.behavior > summary {
+  cursor: pointer;
+  padding-block: 1rem;
+  font-weight: 600;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.behavior > summary::marker {
+  font-size: 0.75em;
+}
+
+.behavior summary:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+.behavior-body {
+  padding-block: 0 1.25rem;
+}
+
+.frantss-docs-prose .behavior-body p {
+  margin-block: 0.5rem;
+}
+
+.frantss-docs-prose .behavior-body .behavior-label {
+  margin-block: 1.25rem 0.5rem;
+  font-weight: 600;
+}
+
+.frantss-docs-prose .behavior-body > :first-child {
+  margin-top: 0;
+}
+
+.frantss-docs-prose .behavior-body > :last-child {
+  margin-bottom: 0;
+}
+
+.frantss-docs-prose .behavior-body table {
+  margin-block: 0.5rem;
+  border: 0;
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.frantss-docs-prose .behavior-body .overflow-auto {
+  margin-block: 0.75rem;
+}
+
+.behavior-body :is(th, td) {
+  border: 0;
+  border-bottom: 1px solid var(--color-fd-border);
+  background: transparent;
+  padding: 0.625rem 0.75rem;
+  font-size: 0.875rem;
+  font-style: normal;
+  line-height: 1.5;
+  vertical-align: top;
+}
+
+.behavior-specification {
+  margin-top: 1rem;
+  color: var(--color-fd-muted-foreground);
+  font-size: 0.875rem;
+}
+
+.behavior-specification > summary {
+  cursor: pointer;
+  padding-block: 0.5rem;
+}
+
+.frantss-docs-prose .behavior-specification code {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  color: inherit;
+  font-size: inherit;
+}
+
+.frantss-docs-prose .behavior-specification > .behavior-step {
+  display: grid;
+  grid-template-columns: 3.5rem minmax(0, 1fr);
+  column-gap: 0.75rem;
+  margin-block: 0.5rem;
+  color: var(--color-fd-foreground);
+}
+
+.behavior-step > strong {
+  font-weight: 600;
+}
+
+.behavior-body p:not(.behavior-step) {
+  white-space: pre-wrap;
+}
+
+.playground {
+  min-width: 0;
+  color: var(--color-fd-foreground);
+}
+
+.playground-examples,
+.playground-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.playground-examples {
+  margin-bottom: 1.5rem;
+}
+
+.playground :is(select, textarea, button) {
+  border: 1px solid var(--frantss-docs-line-strong);
+  background: var(--color-fd-card);
+  color: var(--color-fd-foreground);
+  font: inherit;
+}
+
+.playground :is(select, button) {
+  min-height: 2.75rem;
+  padding: 0.5rem 0.75rem;
+}
+
+.playground select {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.playground-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.playground textarea {
+  display: block;
+  width: 100%;
+  min-height: 16rem;
+  padding: 1rem;
+  resize: vertical;
+  line-height: 1.7;
+  tab-size: 2;
+}
+
+.playground-actions {
+  margin-top: 0.75rem;
+}
+
+.playground button {
+  cursor: pointer;
+}
+
+.playground button:hover:not(:disabled) {
+  background: var(--color-fd-muted);
+}
+
+.playground button.playground-run {
+  border-color: var(--color-fd-primary);
+  background: var(--color-fd-primary);
+  color: var(--color-fd-primary-foreground);
+}
+
+.playground button.playground-run:hover:not(:disabled) {
+  border-color: var(--color-fd-foreground);
+  background: var(--color-fd-foreground);
+  color: var(--color-fd-background);
+}
+
+.playground button:disabled {
+  cursor: not-allowed;
+  background: var(--color-fd-muted);
+  border-color: var(--frantss-docs-line-strong);
+  color: var(--color-fd-muted-foreground);
+}
+
+.playground .playground-help {
+  margin-block: 0.75rem 1.5rem;
+  color: var(--color-fd-muted-foreground);
+  font-size: 0.875rem;
+}
+
+.playground-output {
+  min-width: 0;
+  border: 1px solid var(--frantss-docs-line-strong);
+  background: var(--color-fd-card);
+  padding: 1rem;
+}
+
+.playground-output h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1em;
+}
+
+.playground-output :is(p, pre) {
+  margin: 0;
+}
+
+.playground-output pre {
+  max-height: 24rem;
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.playground-output .playground-error {
+  margin-top: 0.75rem;
+  font-weight: 700;
+}

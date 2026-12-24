@@ -29,4 +29,11 @@ formatRelative(clock.add({ days: 1 }), clock) === 'tomorrow at ' + clockText; //
 
 Related: [format](./format.md), [formatDistance](./formatDistance.md), [formatDistanceStrict](./formatDistanceStrict.md).
 
-Behaviors: [REL-010: Relative phrases select calendar dates around the base](https://github.com/Frantss/temporal-fns/blob/main/test/features/relative-descriptions.feature#L154); [REL-011: Date-time relative phrases include the value's clock even for distant dates](https://github.com/Frantss/temporal-fns/blob/main/test/features/relative-descriptions.feature#L172); [REL-012: Relative instant dates are determined in the explicit zone](https://github.com/Frantss/temporal-fns/blob/main/test/features/relative-descriptions.feature#L185); [REL-028: A common zone determines both the date phrase and clock of a zoned relative call](https://github.com/Frantss/temporal-fns/blob/main/test/features/relative-descriptions.feature#L367).
+## Behaviors
+
+```behaviors
+REL-010
+REL-011
+REL-012
+REL-028
+```

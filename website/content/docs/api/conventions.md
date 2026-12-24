@@ -4,7 +4,7 @@ title: 'Input types and conventions'
 
 [API index](./index.md) · [Types and options](./types.md)
 
-These rules apply to the linked functions. See each function file for its description, examples, related APIs, and behavior links.
+These rules apply to the linked functions. See each function page for its description, examples, related APIs, and expandable behaviors.
 
 ## Formatting and parsing
 
@@ -47,7 +47,23 @@ These functions read or render `Temporal.Duration` components. They do not balan
 
 Accept `PlainDate`, `PlainDateTime`, `ZonedDateTime`, or `Instant`. Pair calls require matching kinds and follow the [calendar comparison zone rules](./index.md#calendar-comparison-zones). Text supports `en-US` only.
 
-Plain date-times use wall-clock distance. Zoned values and instants use elapsed seconds, minutes, and hours; calendar days, months, and years depend on the viewing zone. Calendar-relative totals preserve successful native Temporal results. At range edges, extended month/year totals support plain values and fixed-offset/UTC contexts; named zones retain native range failures. See the [range behaviors](https://github.com/Frantss/temporal-fns/blob/main/test/features/relative-range.feature).
+Plain date-times use wall-clock distance. Zoned values and instants use elapsed seconds, minutes, and hours; calendar days, months, and years depend on the viewing zone. Calendar-relative totals preserve successful native Temporal results. At range edges, extended month/year totals support plain values and fixed-offset/UTC contexts; named zones retain native range failures. See the range behaviors below.
+
+```behaviors
+RNG-001
+RNG-002
+RNG-003
+RNG-004
+RNG-005
+RNG-006
+RNG-007
+RNG-008
+RNG-009
+RNG-010
+RNG-011
+RNG-012
+RNG-013
+```
 
 ## Period boundaries
 
@@ -93,7 +109,20 @@ Sequences return arrays of the endpoint kind, ordered by increasing time or cale
 
 The first result is the start of the containing period, so it can precede the precise interval start. Include subsequent period starts at or before the interval end. Equal endpoints still emit their containing period, except when a weekend filter removes it.
 
-Where supported, `step` defaults to `1` and must be a positive safe integer. Steps advance from the first containing period; the final endpoint is included only when reached. A missing first boundary throws; advancing beyond the representable range stops enumeration after the emitted values. No extra value past the endpoint is required. See the [sequence range behaviors](https://github.com/Frantss/temporal-fns/blob/main/test/features/sequences.feature#L196).
+Where supported, `step` defaults to `1` and must be a positive safe integer. Steps advance from the first containing period; the final endpoint is included only when reached. A missing first boundary throws; advancing beyond the representable range stops enumeration after the emitted values. No extra value past the endpoint is required. See the sequence range behaviors below.
+
+```behaviors
+SEQ-019
+SEQ-020
+SEQ-021
+SEQ-022
+SEQ-023
+SEQ-024
+SEQ-025
+SEQ-026
+SEQ-027
+SEQ-028
+```
 
 ## Calendar widget adapters
 

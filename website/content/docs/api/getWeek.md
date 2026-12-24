@@ -21,4 +21,11 @@ getWeek(Temporal.PlainDate.from('2021-01-01'), {
 
 Related: [getWeekYear](./getWeekYear.md), [getWeekOfMonth](./getWeekOfMonth.md), [isSameWeek](./isSameWeek.md).
 
-Behaviors: [CAL-006: Week numbers and their week-years are a pair](https://github.com/Frantss/temporal-fns/blob/main/test/features/calendar-queries.feature#L65); [CAL-007: Every week-start and first-week anchor combination follows the containing week rule](https://github.com/Frantss/temporal-fns/blob/main/test/features/calendar-queries.feature#L81); [CAL-010: First-week anchors are dates from 1 through 7](https://github.com/Frantss/temporal-fns/blob/main/test/features/calendar-queries.feature#L126); [CAL-013: Every week-grid query validates its weekday boundary](https://github.com/Frantss/temporal-fns/blob/main/test/features/calendar-queries.feature#L155).
+## Behaviors
+
+```behaviors
+CAL-006
+CAL-007
+CAL-010
+CAL-013
+```

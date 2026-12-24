@@ -64,3 +64,5 @@ npm run check
 Run the executable [Gherkin specifications](test/features/) with `npm test`. Tests use the Temporal polyfill by default; use `npm run test:native` on a runtime with native Temporal.
 
 Run the Fumadocs site with `npm run docs:dev`. Build static files with `npm run docs:build`. The site uses the reusable [@frantss/fumadocs-theme package](https://github.com/Frantss/fumadocs-theme).
+
+API pages use fenced `behaviors` blocks containing case IDs, one per line. The docs build expands these IDs into sections with steps and example tables from `test/features/*.feature`. Edit those feature files to change a behavior; unknown IDs fail the docs build.

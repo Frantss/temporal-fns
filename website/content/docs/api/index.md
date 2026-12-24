@@ -4,7 +4,7 @@ title: 'API reference'
 
 The API is experimental. See [installation and setup](/docs#install) before running these examples.
 
-Import functions from `@frantss/temporal-fns`, except the two [calendar widget adapters](./conventions.md#calendar-widget-adapters), which use `@frantss/temporal-fns/calendar`. Each function has its own file with examples, related APIs, and executable Gherkin behavior links. Group links describe shared input types and conventions.
+Import functions from `@frantss/temporal-fns`, except the two [calendar widget adapters](./conventions.md#calendar-widget-adapters), which use `@frantss/temporal-fns/calendar`. Each function has its own page with examples, related APIs, and expandable behavior specifications. Group links describe shared input types and conventions.
 
 ## Functions
 
@@ -33,7 +33,28 @@ Import functions from `@frantss/temporal-fns`, except the two [calendar widget a
 - Functions return a supported input kind unless their entry specifies a scalar, Date, tuple, or array. Partial values do not gain fields they lack.
 - All examples assume the installation and [TypeScript setup](./types.md#typescript-setup) are complete. Each TypeScript block has its own imports and variables. `// =>` comments show expected results; `// throws` comments identify deliberate failures.
 
-Behaviors: [package and ownership contracts](https://github.com/Frantss/temporal-fns/blob/main/test/features/contracts.feature), [input-kind coverage](https://github.com/Frantss/temporal-fns/blob/main/test/features/type-coverage.feature), [TypeScript overload constraints](https://github.com/Frantss/temporal-fns/blob/main/test/features/declarations.feature).
+```behaviors
+CON-001
+CON-002
+CON-003
+CON-004
+CON-005
+CON-006
+CON-007
+CON-008
+CON-009
+CON-010
+TYPE-001
+TYPE-002
+TS-001
+TS-002
+TS-003
+TS-004
+TS-005
+TS-006
+TS-007
+TS-008
+```
 
 ## Calendar comparison zones
 
@@ -48,7 +69,51 @@ Behaviors: [package and ownership contracts](https://github.com/Frantss/temporal
 
 These rules are specific to calendar comparisons. [Collection selection](./conventions.md#collection-selection) and [interval queries](./conventions.md#interval-queries) order zoned values by exact instant across zones. [Sequences](./conventions.md#interval-sequences) require matching endpoint zones. Parsing, formatting, and ToNow functions describe their own context requirements.
 
-Behaviors: [comparison context](https://github.com/Frantss/temporal-fns/blob/main/test/features/comparisons.feature), [relative context](https://github.com/Frantss/temporal-fns/blob/main/test/features/relative-descriptions.feature), [business-day context](https://github.com/Frantss/temporal-fns/blob/main/test/features/business-days.feature#L147).
+```behaviors
+CMP-001
+CMP-002
+CMP-003
+CMP-004
+CMP-005
+CMP-011
+CMP-012
+CMP-006
+CMP-007
+CMP-008
+CMP-009
+CMP-010
+REL-001
+REL-002
+REL-003
+REL-004
+REL-005
+REL-006
+REL-007
+REL-008
+REL-009
+REL-010
+REL-011
+REL-012
+REL-013
+REL-014
+REL-015
+REL-016
+REL-017
+REL-018
+REL-019
+REL-020
+REL-021
+REL-022
+REL-023
+REL-024
+REL-025
+REL-026
+REL-027
+REL-028
+REL-029
+REL-030
+BUS-013
+```
 
 ## Types and options
 
@@ -56,4 +121,4 @@ See [exported types and options](./types.md) for value unions, result tuples, in
 
 ## Behavior specifications
 
-The links on each function lead to the source Gherkin scenarios under [test/features](https://github.com/Frantss/temporal-fns/tree/main/test/features). Stable case IDs identify each rule; scenario outlines contain the full set of examples. See the [development instructions](https://github.com/Frantss/temporal-fns/blob/main/README.md#development) to run them.
+Expand a behavior on an API page to read its examples. Open its Specification disclosure for Gherkin steps, background tables, the case ID, and a source link. These sections are generated from the executable scenarios under [test/features](https://github.com/Frantss/temporal-fns/tree/main/test/features). See the [development instructions](https://github.com/Frantss/temporal-fns/blob/main/README.md#development) to run them.

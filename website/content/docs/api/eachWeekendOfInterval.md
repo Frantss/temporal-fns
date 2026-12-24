@@ -22,4 +22,12 @@ eachWeekendOfInterval(interval, { weekendDays: [] }); // => []
 
 Related: [isWeekend](./isWeekend.md), [eachDayOfInterval](./eachDayOfInterval.md), [addBusinessDays](./addBusinessDays.md).
 
-Behaviors: [SEQ-006: Weekend sequences filter containing days by weekendDays](https://github.com/Frantss/temporal-fns/blob/main/test/features/sequences.feature#L56); [SEQ-014: Calendar day sequences omit dates that never occurred](https://github.com/Frantss/temporal-fns/blob/main/test/features/sequences.feature#L131); [SEQ-021: Sequence configuration shares the week and weekend constraints](https://github.com/Frantss/temporal-fns/blob/main/test/features/sequences.feature#L209); [SEQ-024: Weekend filtering does not require a weekend to occur](https://github.com/Frantss/temporal-fns/blob/main/test/features/sequences.feature#L238); [BUS-017: All weekend consumers validate a configuration with no working day](https://github.com/Frantss/temporal-fns/blob/main/test/features/business-days.feature#L183).
+## Behaviors
+
+```behaviors
+SEQ-006
+SEQ-014
+SEQ-021
+SEQ-024
+BUS-017
+```

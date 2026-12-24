@@ -24,4 +24,13 @@ toCalendarDate(Temporal.PlainDateTime.from('2026-10-23T12:00:00.000001')); // th
 
 Related: [fromCalendarDate](./fromCalendarDate.md), [format](./format.md), [parse](./parse.md).
 
-Behaviors: [ADP-001: toCalendarDate copies fields into the host zone](https://github.com/Frantss/temporal-fns/blob/main/test/features/adapters.feature#L5); [ADP-002: A zoned calendar adapter deliberately copies fields rather than the instant](https://github.com/Frantss/temporal-fns/blob/main/test/features/adapters.feature#L17); [ADP-003: Years zero through ninety-nine are copied literally](https://github.com/Frantss/temporal-fns/blob/main/test/features/adapters.feature#L25); [ADP-005: Sub-millisecond precision cannot be silently discarded](https://github.com/Frantss/temporal-fns/blob/main/test/features/adapters.feature#L48); [ADP-006: A host gap is rejected instead of shifting the copied fields](https://github.com/Frantss/temporal-fns/blob/main/test/features/adapters.feature#L59); [ADP-011: A valid Temporal value may exceed the Date range in the host zone](https://github.com/Frantss/temporal-fns/blob/main/test/features/adapters.feature#L102).
+## Behaviors
+
+```behaviors
+ADP-001
+ADP-002
+ADP-003
+ADP-005
+ADP-006
+ADP-011
+```

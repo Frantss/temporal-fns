@@ -24,4 +24,13 @@ parseDuration('PT1H'); // throws RangeError
 
 Related: [tryParseDuration](./tryParseDuration.md), [formatDuration](./formatDuration.md), [parse](./parse.md).
 
-Behaviors: [DUR-004: Every documented short unit maps to its own component](https://github.com/Frantss/temporal-fns/blob/main/test/features/durations.feature#L43); [DUR-005: Singular and plural names are accepted without imposing order](https://github.com/Frantss/temporal-fns/blob/main/test/features/durations.feature#L61); [DUR-006: One leading sign applies to all components](https://github.com/Frantss/temporal-fns/blob/main/test/features/durations.feature#L83); [DUR-008: Invalid duration text fails consistently](https://github.com/Frantss/temporal-fns/blob/main/test/features/durations.feature#L101); [DUR-013: Human units are case-insensitive](https://github.com/Frantss/temporal-fns/blob/main/test/features/durations.feature#L168); [DUR-014: Surrounding whitespace is trimmed without changing component separation](https://github.com/Frantss/temporal-fns/blob/main/test/features/durations.feature#L180).
+## Behaviors
+
+```behaviors
+DUR-004
+DUR-005
+DUR-006
+DUR-008
+DUR-013
+DUR-014
+```

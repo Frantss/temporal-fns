@@ -21,4 +21,11 @@ clamp(inside, { start, end }) === inside; // => true
 
 Related: [isWithinInterval](./isWithinInterval.md), [min](./min.md), [max](./max.md).
 
-Behaviors: [INT-002: Clamp returns the input or an original endpoint](https://github.com/Frantss/temporal-fns/blob/main/test/features/intervals.feature#L18); [INT-006: Point membership and clamping still use closed endpoints](https://github.com/Frantss/temporal-fns/blob/main/test/features/intervals.feature#L80); [INT-007: Reversed intervals are invalid for every interval query](https://github.com/Frantss/temporal-fns/blob/main/test/features/intervals.feature#L89); [INT-012: All ordered kinds preserve membership, clamping identity and overlap rules](https://github.com/Frantss/temporal-fns/blob/main/test/features/intervals.feature#L146).
+## Behaviors
+
+```behaviors
+INT-002
+INT-006
+INT-007
+INT-012
+```

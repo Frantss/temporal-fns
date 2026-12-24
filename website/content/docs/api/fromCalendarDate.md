@@ -22,4 +22,12 @@ fromCalendarDate(new Date(NaN)); // throws RangeError
 
 Related: [toCalendarDate](./toCalendarDate.md), [format](./format.md), [parse](./parse.md).
 
-Behaviors: [ADP-003: Years zero through ninety-nine are copied literally](https://github.com/Frantss/temporal-fns/blob/main/test/features/adapters.feature#L25); [ADP-004: fromCalendarDate reads host-local fields into a zone-free value](https://github.com/Frantss/temporal-fns/blob/main/test/features/adapters.feature#L39); [ADP-007: A repeated host time can preserve its displayed fields](https://github.com/Frantss/temporal-fns/blob/main/test/features/adapters.feature#L66); [ADP-009: Invalid legacy inputs are rejected](https://github.com/Frantss/temporal-fns/blob/main/test/features/adapters.feature#L82); [ADP-010: Callers can choose date-only precision explicitly after reading a widget](https://github.com/Frantss/temporal-fns/blob/main/test/features/adapters.feature#L94).
+## Behaviors
+
+```behaviors
+ADP-003
+ADP-004
+ADP-007
+ADP-009
+ADP-010
+```

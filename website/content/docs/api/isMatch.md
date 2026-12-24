@@ -21,4 +21,11 @@ isMatch('2026', 'yy', reference); // throws RangeError
 
 Related: [parse](./parse.md), [tryParse](./tryParse.md), [format](./format.md).
 
-Behaviors: [PAR-004: Impossible or incomplete input has the same failure across parser variants](https://github.com/Frantss/temporal-fns/blob/main/test/features/parsing.feature#L51); [PAR-005: Input consumption includes trailing line breaks](https://github.com/Frantss/temporal-fns/blob/main/test/features/parsing.feature#L70); [PAR-009: Configuration failures still throw from all parser variants](https://github.com/Frantss/temporal-fns/blob/main/test/features/parsing.feature#L127); [PAR-018: A complete literal match retains all reference fields](https://github.com/Frantss/temporal-fns/blob/main/test/features/parsing.feature#L231).
+## Behaviors
+
+```behaviors
+PAR-004
+PAR-005
+PAR-009
+PAR-018
+```

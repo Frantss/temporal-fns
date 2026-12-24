@@ -45,6 +45,8 @@ if (error === null) {
 
 ## API reference
 
+Try the [playground](./playground.mdx) to edit examples and run the library in your browser.
+
 Browse [all functions](./api/index.md), [input conventions](./api/conventions.md), and [exported types and options](./api/types.md).
 
 Each function has its own page with examples, related APIs, and links to the executable Gherkin behaviors. Calendar widget adapters use the `@frantss/temporal-fns/calendar` entry point.

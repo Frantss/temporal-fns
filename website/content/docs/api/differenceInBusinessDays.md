@@ -29,4 +29,11 @@ differenceInBusinessDays(
 
 Related: [addBusinessDays](./addBusinessDays.md), [subBusinessDays](./subBusinessDays.md), [isBusinessDay](./isBusinessDay.md).
 
-Behaviors: [BUS-005: Business differences count the lower-inclusive upper-exclusive date range](https://github.com/Frantss/temporal-fns/blob/main/test/features/business-days.feature#L61); [BUS-006: Business differences ignore clock fields](https://github.com/Frantss/temporal-fns/blob/main/test/features/business-days.feature#L77); [BUS-010: Zoned differences exclude skipped working dates](https://github.com/Frantss/temporal-fns/blob/main/test/features/business-days.feature#L109); [BUS-013: Different zoned differences require an explicit comparison zone](https://github.com/Frantss/temporal-fns/blob/main/test/features/business-days.feature#L147).
+## Behaviors
+
+```behaviors
+BUS-005
+BUS-006
+BUS-010
+BUS-013
+```

@@ -23,4 +23,12 @@ formatDistanceToNow(tomorrow, { timeZone: 'UTC' }); // => '1 day'
 
 Related: [formatDistance](./formatDistance.md), [formatDistanceToNowStrict](./formatDistanceToNowStrict.md), [formatRelative](./formatRelative.md).
 
-Behaviors: [REL-015: ToNow supports all four relative kinds in an explicit clock context](https://github.com/Frantss/temporal-fns/blob/main/test/features/relative-descriptions.feature#L216); [REL-016: ToNow reads the current clock separately for each call](https://github.com/Frantss/temporal-fns/blob/main/test/features/relative-descriptions.feature#L231); [REL-017: Zoned ToNow values supply their own default viewing zone](https://github.com/Frantss/temporal-fns/blob/main/test/features/relative-descriptions.feature#L245); [REL-019: ToNow requires an explicit zone for plain and instant values](https://github.com/Frantss/temporal-fns/blob/main/test/features/relative-descriptions.feature#L263); [REL-026: Approximate ToNow calls retain phrase options](https://github.com/Frantss/temporal-fns/blob/main/test/features/relative-descriptions.feature#L342).
+## Behaviors
+
+```behaviors
+REL-015
+REL-016
+REL-017
+REL-019
+REL-026
+```

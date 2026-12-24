@@ -24,4 +24,13 @@ closestTo(Temporal.PlainTime.from('23:59'), [
 
 Related: [closestIndexTo](./closestIndexTo.md), [min](./min.md), [max](./max.md).
 
-Behaviors: [SEL-002: Closest selection uses the first occurrence in a distance tie](https://github.com/Frantss/temporal-fns/blob/main/test/features/collections.feature#L23); [SEL-003: Empty collections return undefined](https://github.com/Frantss/temporal-fns/blob/main/test/features/collections.feature#L41); [SEL-006: Closest exact instants retain nanosecond differences](https://github.com/Frantss/temporal-fns/blob/main/test/features/collections.feature#L73); [SEL-007: Clock distance is linear and never wraps across midnight](https://github.com/Frantss/temporal-fns/blob/main/test/features/collections.feature#L83); [SEL-009: Plain date-time distance is wall-clock distance](https://github.com/Frantss/temporal-fns/blob/main/test/features/collections.feature#L95); [SEL-010: Mixed kinds are rejected throughout a collection](https://github.com/Frantss/temporal-fns/blob/main/test/features/collections.feature#L103).
+## Behaviors
+
+```behaviors
+SEL-002
+SEL-003
+SEL-006
+SEL-007
+SEL-009
+SEL-010
+```

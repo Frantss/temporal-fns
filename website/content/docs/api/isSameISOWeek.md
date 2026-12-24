@@ -18,4 +18,10 @@ isSameISOWeek(Temporal.PlainDate.from('2025-01-01'), Temporal.PlainDate.from('20
 
 Related: [isSameWeek](./isSameWeek.md), [startOfISOWeek](./startOfISOWeek.md), [getWeekYear](./getWeekYear.md).
 
-Behaviors: [CMP-001: Period equality checks the period and its year](https://github.com/Frantss/temporal-fns/blob/main/test/features/comparisons.feature#L5); [CMP-003: Week equality crosses a calendar-year boundary](https://github.com/Frantss/temporal-fns/blob/main/test/features/comparisons.feature#L41); [CMP-004: Equal week numbers in different years do not imply equal weeks](https://github.com/Frantss/temporal-fns/blob/main/test/features/comparisons.feature#L51).
+## Behaviors
+
+```behaviors
+CMP-001
+CMP-003
+CMP-004
+```

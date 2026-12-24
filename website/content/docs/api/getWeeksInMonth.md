@@ -19,4 +19,10 @@ getWeeksInMonth(Temporal.PlainYearMonth.from('-271821-04')); // => 5
 
 Related: [getWeekOfMonth](./getWeekOfMonth.md), [eachWeekOfInterval](./eachWeekOfInterval.md), [startOfMonth](./startOfMonth.md).
 
-Behaviors: [CAL-009: Month grid size needs a year and month but does not need a day](https://github.com/Frantss/temporal-fns/blob/main/test/features/calendar-queries.feature#L113); [CAL-013: Every week-grid query validates its weekday boundary](https://github.com/Frantss/temporal-fns/blob/main/test/features/calendar-queries.feature#L155); [CAL-014: Month grids at the limits do not invent a required reference day](https://github.com/Frantss/temporal-fns/blob/main/test/features/calendar-queries.feature#L171).
+## Behaviors
+
+```behaviors
+CAL-009
+CAL-013
+CAL-014
+```

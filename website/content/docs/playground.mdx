@@ -1,0 +1,13 @@
+---
+title: Playground
+description: Edit JavaScript examples and run temporal-fns in your browser.
+full: true
+---
+
+import { Playground } from '../../components/playground/playground';
+
+`Temporal` and all [main exports](./api/index.md) are available by name, such as `format` and `addBusinessDays`. The [calendar adapters](./api/toCalendarDate.md) are available as `calendar.toCalendarDate` and `calendar.fromCalendarDate`.
+
+The playground bundles the local library and the Temporal polyfill. Write JavaScript without import statements or TypeScript syntax. Calendar adapters use your browser's time zone.
+
+<Playground />

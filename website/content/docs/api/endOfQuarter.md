@@ -18,4 +18,11 @@ endOfQuarter(Temporal.PlainDateTime.from('2026-05-17T14:30')).toString(); // => 
 
 Related: [startOfQuarter](./startOfQuarter.md), [getQuarter](./getQuarter.md), [endOfYear](./endOfYear.md).
 
-Behaviors: [BND-001: Plain date boundaries return complete dates](https://github.com/Frantss/temporal-fns/blob/main/test/features/boundaries.feature#L5); [BND-002: Plain date-time boundaries retain nanosecond endpoint precision](https://github.com/Frantss/temporal-fns/blob/main/test/features/boundaries.feature#L23); [BND-004: Month and quarter ends follow leap years and year boundaries](https://github.com/Frantss/temporal-fns/blob/main/test/features/boundaries.feature#L54); [BND-005: Year-month boundaries return months rather than invent days](https://github.com/Frantss/temporal-fns/blob/main/test/features/boundaries.feature#L72).
+## Behaviors
+
+```behaviors
+BND-001
+BND-002
+BND-004
+BND-005
+```

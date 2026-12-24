@@ -18,4 +18,10 @@ startOfISOWeek(Temporal.PlainDateTime.from('2026-10-23T14:30')).hour; // => 0
 
 Related: [endOfISOWeek](./endOfISOWeek.md), [startOfWeek](./startOfWeek.md), [isSameISOWeek](./isSameISOWeek.md).
 
-Behaviors: [BND-001: Plain date boundaries return complete dates](https://github.com/Frantss/temporal-fns/blob/main/test/features/boundaries.feature#L5); [BND-002: Plain date-time boundaries retain nanosecond endpoint precision](https://github.com/Frantss/temporal-fns/blob/main/test/features/boundaries.feature#L23); [BND-015: Every zoned boundary returns the local period boundary in the original zone](https://github.com/Frantss/temporal-fns/blob/main/test/features/boundaries.feature#L177).
+## Behaviors
+
+```behaviors
+BND-001
+BND-002
+BND-015
+```

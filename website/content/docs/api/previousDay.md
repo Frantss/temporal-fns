@@ -20,4 +20,10 @@ previousDay(Temporal.PlainDateTime.from('2026-10-22T12:30'), 3).toString(); // =
 
 Related: [nextDay](./nextDay.md), [subBusinessDays](./subBusinessDays.md), [endOfWeek](./endOfWeek.md).
 
-Behaviors: [CAL-001: Weekday navigation is strictly next or previous](https://github.com/Frantss/temporal-fns/blob/main/test/features/calendar-queries.feature#L5); [CAL-003: A missing weekday occurrence is skipped rather than returning another weekday](https://github.com/Frantss/temporal-fns/blob/main/test/features/calendar-queries.feature#L25); [CAL-004: Weekday numbers cannot wrap or be fractional](https://github.com/Frantss/temporal-fns/blob/main/test/features/calendar-queries.feature#L37).
+## Behaviors
+
+```behaviors
+CAL-001
+CAL-003
+CAL-004
+```
