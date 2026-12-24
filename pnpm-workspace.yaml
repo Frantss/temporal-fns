@@ -1,0 +1,17 @@
+packages:
+  - website
+catalog:
+  vite: npm:@voidzero-dev/vite-plus-core@8.4.4001
+  vite-plus: 1.11.1
+overrides:
+  vite@*: 'catalog:'
+  vitest@*: 5.1.2
+peerDependencyRules:
+  allowAny:
+    - vite
+  allowedVersions:
+    vite: '*'
+allowBuilds:
+  workerd: true
+  sharp: true
+  esbuild: true

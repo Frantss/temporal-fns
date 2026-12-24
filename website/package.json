@@ -4,10 +4,10 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "predev": "npm run build --prefix ..",
+    "predev": "pnpm --dir .. run build",
     "dev": "next dev",
-    "prebuild": "npm run build --prefix ..",
-    "pretypecheck": "npm run build --prefix ..",
+    "prebuild": "pnpm --dir .. run build",
+    "pretypecheck": "pnpm --dir .. run build",
     "build": "next build && node scripts/build-cloudflare.mjs",
     "build:production": "next build && node scripts/build-cloudflare.mjs production",
     "preview": "node scripts/preview-cloudflare.mjs",
