@@ -7,8 +7,12 @@
     "predev": "npm run build --prefix ..",
     "dev": "next dev",
     "prebuild": "npm run build --prefix ..",
-    "build": "next build",
     "pretypecheck": "npm run build --prefix ..",
+    "build": "next build && node scripts/build-cloudflare.mjs",
+    "build:production": "next build && node scripts/build-cloudflare.mjs production",
+    "preview": "node scripts/preview-cloudflare.mjs",
+    "deploy": "cf deploy --prebuilt --mode preview",
+    "deploy:production": "cf deploy --prebuilt --mode production",
     "typecheck": "fumadocs-mdx && tsc --noEmit",
     "postinstall": "fumadocs-mdx"
   },
@@ -25,16 +29,19 @@
   "devDependencies": {
     "@cucumber/gherkin": "42.0.1",
     "@cucumber/messages": "34.2.1",
+    "@cloudflare/build-output-utils": "0.9.7",
     "@tailwindcss/postcss": "^4.0.0",
     "@types/mdast": "^4.0.4",
     "@types/mdx": "^2.0.0",
     "@types/node": "^24.0.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
+    "cf": "1.0.0-beta.27",
+    "miniflare": "5.20261101.0-beta",
     "tailwindcss": "^4.0.0",
     "typescript": "6.0.3"
   },
   "engines": {
-    "node": ">=20.9.0"
+    "node": "^22.23.0 || ^24.22.0 || ^26.12.0"
   }
 }

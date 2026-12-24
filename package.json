@@ -43,6 +43,10 @@
     "lint": "vp lint --deny-warnings",
     "docs:dev": "npm run dev --workspace temporal-fns-docs",
     "docs:build": "npm run build --workspace temporal-fns-docs",
+    "docs:build:production": "npm run build:production --workspace temporal-fns-docs",
+    "docs:preview": "npm run preview --workspace temporal-fns-docs",
+    "docs:deploy": "npm run deploy --workspace temporal-fns-docs",
+    "docs:deploy:production": "npm run deploy:production --workspace temporal-fns-docs",
     "docs:typecheck": "npm run typecheck --workspace temporal-fns-docs"
   },
   "dependencies": {

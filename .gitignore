@@ -7,5 +7,6 @@ coverage/
 
 website/.source/
 website/out/
+website/.cloudflare/
 website/next-env.d.ts
 website/*.tsbuildinfo
