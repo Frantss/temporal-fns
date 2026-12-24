@@ -13,7 +13,16 @@ const library = [
 ];
 const checks = {
   package: 'website',
-  inputs: [...library, 'tsconfig.test.json', 'vite.config.ts', 'test/**', 'README.md', 'AGENTS.md'],
+  inputs: [
+    ...library,
+    'lefthook.yml',
+    'scripts/install-hooks.mjs',
+    'tsconfig.test.json',
+    'vite.config.ts',
+    'test/**',
+    'README.md',
+    'AGENTS.md',
+  ],
 };
 
 export default defineWorkflow('ci', {

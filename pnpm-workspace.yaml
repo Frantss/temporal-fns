@@ -13,6 +13,7 @@ peerDependencyRules:
   allowedVersions:
     vite: '*'
 allowBuilds:
+  lefthook: false
   workerd: true
   sharp: true
   esbuild: true

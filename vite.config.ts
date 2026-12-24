@@ -2,6 +2,9 @@ import { defineConfig } from 'vite-plus';
 import { cucumber } from '@lotun/vitest-cucumber';
 
 export default defineConfig({
+  staged: {
+    '*': 'vp check --no-error-on-unmatched-pattern --deny-warnings',
+  },
   plugins: [cucumber({ import: ['test/behavior/steps.ts'] })],
   lint: {
     ignorePatterns: [
