@@ -40,7 +40,7 @@ export default defineWorkflow('ci', {
     {
       name: 'Validate tarball',
       run: 'pnpm run test:packed',
-      cache: { inputs: [...library, 'README.md', 'test/packed.sh'] },
+      cache: { inputs: [...library, 'LICENSE', 'README.md', 'test/packed.sh'] },
     },
     {
       name: 'Build documentation',

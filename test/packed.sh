@@ -16,6 +16,8 @@ import { readdirSync, readFileSync } from 'node:fs';
 const base = 'node_modules/@frantss/temporal-fns';
 const pkg = JSON.parse(readFileSync(`${base}/package.json`, 'utf8'));
 assert.equal(pkg.type, 'module');
+assert.equal(pkg.license, 'MIT');
+assert.match(readFileSync(`${base}/LICENSE`, 'utf8'), /MIT License/);
 assert.ok(pkg.dependencies['temporal-spec']);
 assert.deepEqual(Object.keys(pkg.exports).sort(), ['.', './calendar']);
 for (const entry of Object.values(pkg.exports)) {
