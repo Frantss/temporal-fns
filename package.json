@@ -73,7 +73,7 @@
     "typescript-compiler": "npm:typescript@6.0.3",
     "vite": "catalog:",
     "vite-plus": "catalog:",
-    "vitest": "5.1.2",
+    "vitest": "catalog:",
     "@types/mdast": "^4.0.4"
   },
   "engines": {
