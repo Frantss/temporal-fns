@@ -164,6 +164,12 @@ settings:
 
 catalogs:
   default:
+    deno:
+      specifier: 2.9.10
+      version: 2.9.10
+    lefthook:
+      specifier: 2.3.3
+      version: 2.3.3
     react:
       specifier: 19.3.1
       version: 19.3.1
@@ -217,10 +223,10 @@ importers:
         specifier: ^24.19.2
         version: 24.19.5
       deno:
-        specifier: 2.9.10
+        specifier: 'catalog:'
         version: 2.9.10
       lefthook:
-        specifier: 2.3.3
+        specifier: 'catalog:'
         version: 2.3.3
       temporal-polyfill:
         specifier: ^1.0.6

@@ -60,8 +60,8 @@
     "temporal-spec": "^1.0.1"
   },
   "devDependencies": {
-    "deno": "2.9.10",
-    "lefthook": "2.3.3",
+    "deno": "catalog:",
+    "lefthook": "catalog:",
     "@cucumber/cucumber": "^13.0.0",
     "@cucumber/gherkin": "42.0.1",
     "@cucumber/messages": "34.2.1",
