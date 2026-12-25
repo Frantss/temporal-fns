@@ -17,6 +17,8 @@ const checks = {
     ...library,
     'lefthook.yml',
     'scripts/install-hooks.mjs',
+    'scripts/check-jsr.mjs',
+    'jsr.json',
     'tsconfig.test.json',
     'vite.config.ts',
     'test/**',
@@ -29,7 +31,7 @@ export default defineWorkflow('ci', {
   on: [pullRequest({ branches: ['main'] }), push({ branches: ['main'] })],
 }).job('verify', {
   size: 'small',
-  egress: ['registry.npmjs.org'],
+  egress: ['registry.npmjs.org', 'github.com', 'release-assets.githubusercontent.com'],
   steps: [
     setup.node(),
     setup.pnpm(),
@@ -41,6 +43,11 @@ export default defineWorkflow('ci', {
       name: 'Validate tarball',
       run: 'pnpm run test:packed',
       cache: { inputs: [...library, 'LICENSE', 'README.md', 'test/packed.sh'] },
+    },
+    {
+      name: 'Validate JSR package',
+      run: 'pnpm run check:jsr',
+      cache: { inputs: [...library, 'LICENSE', 'README.md', 'jsr.json', 'scripts/check-jsr.mjs'] },
     },
     {
       name: 'Build documentation',

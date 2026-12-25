@@ -1,0 +1,27 @@
+{
+  "$schema": "https://jsr.io/schema/config-file.v1.json",
+  "name": "@frantss/temporal-fns",
+  "version": "0.1.0",
+  "license": "MIT",
+  "exports": {
+    ".": "./src/index.ts",
+    "./calendar": "./src/calendar.ts"
+  },
+  "imports": {
+    "temporal-spec": "npm:temporal-spec@^1.0.1",
+    "./src/boundaries.js": "./src/boundaries.ts",
+    "./src/calendar-total.js": "./src/calendar-total.ts",
+    "./src/calendar-utils.js": "./src/calendar-utils.ts",
+    "./src/collections.js": "./src/collections.ts",
+    "./src/durations.js": "./src/durations.ts",
+    "./src/internal.js": "./src/internal.ts",
+    "./src/iso.js": "./src/iso.ts",
+    "./src/patterns.js": "./src/patterns.ts",
+    "./src/relative.js": "./src/relative.ts",
+    "./src/signatures.js": "./src/signatures.ts",
+    "./src/types.js": "./src/types.ts"
+  },
+  "publish": {
+    "include": ["src/*.ts", "README.md", "LICENSE"]
+  }
+}

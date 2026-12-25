@@ -48,10 +48,11 @@
     "docs:deploy:production": "pnpm --dir website run deploy:production",
     "docs:typecheck": "pnpm --dir website run typecheck",
     "check:format": "vp fmt --check",
+    "check:jsr": "node scripts/check-jsr.mjs && deno publish --dry-run --allow-dirty --no-lock",
     "fix:all": "pnpm run fix:rules && pnpm run fix:format",
     "fix:rules": "vp lint --fix",
     "fix:format": "vp fmt --write",
-    "verify": "pnpm run check && pnpm run test && pnpm run test:native && pnpm run test:packed && pnpm run docs:build",
+    "verify": "pnpm run check && pnpm run test && pnpm run test:native && pnpm run test:packed && pnpm run check:jsr && pnpm run docs:build",
     "check:rules": "vp lint --deny-warnings",
     "check:types": "pnpm run build && tsrs -p tsconfig.json --noEmit && tsrs -p tsconfig.test.json && pnpm run docs:typecheck"
   },
@@ -59,6 +60,7 @@
     "temporal-spec": "^1.0.1"
   },
   "devDependencies": {
+    "deno": "2.9.10",
     "lefthook": "2.3.3",
     "@cucumber/cucumber": "^13.0.0",
     "@cucumber/gherkin": "42.0.1",
