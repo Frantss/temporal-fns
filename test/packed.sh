@@ -2,12 +2,14 @@ set -eu
 
 dir=$(mktemp -d "${TMPDIR:-/tmp}/temporal-fns.XXXXXXXX")
 trap 'rm -rf "$dir"' EXIT
+root=$PWD
 tsc="$PWD/node_modules/.bin/tsc"
 spec="$PWD/node_modules/temporal-spec"
 pnpm pack --out "$dir/temporal-fns.tgz"
 cd "$dir"
 printf '{"private":true}\n' > package.json
 npm install --offline --no-audit --no-fund --ignore-scripts --no-package-lock "$spec" ./temporal-fns.tgz
+node "$root/scripts/test-bundles.mjs"
 
 node --input-type=module <<'JS'
 import assert from 'node:assert/strict';

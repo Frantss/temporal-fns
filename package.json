@@ -64,6 +64,7 @@
   },
   "devDependencies": {
     "deno": "catalog:",
+    "esbuild": "catalog:",
     "lefthook": "catalog:",
     "@cucumber/cucumber": "^13.0.0",
     "@cucumber/gherkin": "42.0.1",
