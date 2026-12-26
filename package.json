@@ -54,7 +54,10 @@
     "fix:format": "vp fmt --write",
     "verify": "pnpm run check && pnpm run test && pnpm run test:native && pnpm run test:packed && pnpm run check:jsr && pnpm run docs:build",
     "check:rules": "vp lint --deny-warnings",
-    "check:types": "pnpm run build && tsrs -p tsconfig.json --noEmit && tsrs -p tsconfig.test.json && pnpm run docs:typecheck"
+    "check:types": "pnpm run build && tsrs -p tsconfig.json --noEmit && tsrs -p tsconfig.test.json && pnpm run docs:typecheck",
+    "version:add": "changeset add",
+    "version:status": "changeset status",
+    "version:bump": "changeset version && node scripts/check-jsr.mjs --sync-version && pnpm install --lockfile-only --ignore-scripts && vp fmt --write package.json jsr.json CHANGELOG.md"
   },
   "dependencies": {
     "temporal-spec": "^1.0.1"
@@ -74,7 +77,8 @@
     "vite": "catalog:",
     "vite-plus": "catalog:",
     "vitest": "catalog:",
-    "@types/mdast": "^4.0.4"
+    "@types/mdast": "^4.0.4",
+    "@changesets/cli": "catalog:"
   },
   "engines": {
     "node": ">=20"
