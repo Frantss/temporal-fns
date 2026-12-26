@@ -1,0 +1,6 @@
+{
+  "versioning": "pride",
+  "publish": {
+    "@frantss/temporal-fns": ["npm", "jsr"]
+  }
+}
