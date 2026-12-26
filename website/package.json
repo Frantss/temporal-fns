@@ -8,12 +8,14 @@
     "dev": "next dev",
     "prebuild": "pnpm --dir .. run build",
     "pretypecheck": "pnpm --dir .. run build",
-    "build": "next build && node scripts/build-cloudflare.mjs",
+    "build": "pnpm run build:site",
+    "build:site": "next build && node scripts/build-cloudflare.mjs",
     "build:production": "next build && node scripts/build-cloudflare.mjs production",
     "preview": "node scripts/preview-cloudflare.mjs",
     "deploy": "cf deploy --prebuilt --mode preview",
     "deploy:production": "cf deploy --prebuilt --mode production",
-    "typecheck": "fumadocs-mdx && tsrs --noEmit --incremental false",
+    "typecheck": "pnpm run typecheck:site",
+    "typecheck:site": "fumadocs-mdx && tsrs --noEmit --incremental false",
     "postinstall": "fumadocs-mdx"
   },
   "dependencies": {

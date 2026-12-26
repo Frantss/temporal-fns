@@ -25,6 +25,9 @@ const checks = {
     'test/**',
     'README.md',
     'AGENTS.md',
+    'CONTRIBUTING.md',
+    '.changeset/**',
+    'oss.json',
   ],
 };
 
@@ -38,16 +41,24 @@ export default defineWorkflow('ci', {
     setup.pnpm(),
     { name: 'Audit dependencies', run: 'pnpm audit && pnpm audit signatures' },
     { name: 'Install', run: 'pnpm install --frozen-lockfile' },
-    { name: 'Static checks', run: 'pnpm run check', cache: checks },
-    { name: 'Polyfill', run: 'TEMPORAL_TEST_NATIVE=0 pnpm run test', cache: checks },
-    { name: 'Native', run: 'pnpm run test:native', cache: checks },
     {
-      name: 'Validate tarball',
+      name: 'Build and validate tarball',
       run: 'pnpm run test:packed',
       cache: {
-        inputs: [...library, 'LICENSE', 'README.md', 'test/packed.sh', 'scripts/test-bundles.mjs'],
+        inputs: [
+          ...library,
+          'LICENSE',
+          'README.md',
+          'test/packed.sh',
+          'scripts/test-bundles.mjs',
+          'scripts/install-hooks.mjs',
+        ],
+        outputs: ['dist'],
       },
     },
+    { name: 'Static checks', run: 'pnpm run check:built', cache: checks },
+    { name: 'Polyfill', run: 'TEMPORAL_TEST_NATIVE=0 pnpm exec vp test run', cache: checks },
+    { name: 'Native', run: 'TEMPORAL_TEST_NATIVE=1 pnpm exec vp test run', cache: checks },
     {
       name: 'Validate JSR package',
       run: 'pnpm run check:jsr',
@@ -55,7 +66,7 @@ export default defineWorkflow('ci', {
     },
     {
       name: 'Build documentation',
-      run: 'pnpm run docs:build',
+      run: 'pnpm --dir website run build:site',
       cache: { package: 'website', inputs: [...library, 'test/features/**'] },
     },
   ],

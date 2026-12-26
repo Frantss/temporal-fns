@@ -34,7 +34,8 @@
   "scripts": {
     "prepare": "node scripts/install-hooks.mjs",
     "build": "tsc -p tsconfig.json",
-    "check": "pnpm run check:format && pnpm run check:types && pnpm run check:rules",
+    "check": "pnpm run build && pnpm run check:built",
+    "check:built": "pnpm run check:format && pnpm run check:types:built && pnpm run check:rules",
     "prepack": "pnpm run build",
     "test": "pnpm run build && vp test run",
     "test:native": "pnpm run build && TEMPORAL_TEST_NATIVE=1 vp test run",
@@ -52,9 +53,10 @@
     "fix:all": "pnpm run fix:rules && pnpm run fix:format",
     "fix:rules": "vp lint --fix",
     "fix:format": "vp fmt --write",
-    "verify": "pnpm run check && pnpm run test && pnpm run test:native && pnpm run test:packed && pnpm run check:jsr && pnpm run docs:build",
+    "verify": "pnpm run test:packed && pnpm run check:built && TEMPORAL_TEST_NATIVE=0 vp test run && TEMPORAL_TEST_NATIVE=1 vp test run && pnpm run check:jsr && pnpm --dir website run build:site",
     "check:rules": "vp lint --deny-warnings",
-    "check:types": "pnpm run build && tsrs -p tsconfig.json --noEmit && tsrs -p tsconfig.test.json && pnpm run docs:typecheck",
+    "check:types": "pnpm run build && pnpm run check:types:built",
+    "check:types:built": "tsrs -p tsconfig.json --noEmit && tsrs -p tsconfig.test.json && pnpm --dir website run typecheck:site",
     "version:add": "changeset add",
     "version:status": "changeset status",
     "version:bump": "changeset version && node scripts/check-jsr.mjs --sync-version && pnpm install --lockfile-only --ignore-scripts && vp fmt --write package.json jsr.json CHANGELOG.md"
