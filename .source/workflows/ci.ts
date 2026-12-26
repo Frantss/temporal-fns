@@ -17,6 +17,7 @@ const checks = {
     ...library,
     'lefthook.yml',
     'scripts/install-hooks.mjs',
+    'scripts/test-bundles.mjs',
     'scripts/check-jsr.mjs',
     'jsr.json',
     'tsconfig.test.json',
@@ -35,6 +36,7 @@ export default defineWorkflow('ci', {
   steps: [
     setup.node(),
     setup.pnpm(),
+    { name: 'Audit dependencies', run: 'pnpm audit && pnpm audit signatures' },
     { name: 'Install', run: 'pnpm install --frozen-lockfile' },
     { name: 'Static checks', run: 'pnpm run check', cache: checks },
     { name: 'Polyfill', run: 'TEMPORAL_TEST_NATIVE=0 pnpm run test', cache: checks },
@@ -42,7 +44,9 @@ export default defineWorkflow('ci', {
     {
       name: 'Validate tarball',
       run: 'pnpm run test:packed',
-      cache: { inputs: [...library, 'LICENSE', 'README.md', 'test/packed.sh'] },
+      cache: {
+        inputs: [...library, 'LICENSE', 'README.md', 'test/packed.sh', 'scripts/test-bundles.mjs'],
+      },
     },
     {
       name: 'Validate JSR package',
