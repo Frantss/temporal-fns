@@ -2,7 +2,6 @@ packages:
   - .
   - website
 catalog:
-  '@changesets/cli': 3.0.3
   deno: 2.9.10
   esbuild: 0.28.2
   lefthook: 2.3.3

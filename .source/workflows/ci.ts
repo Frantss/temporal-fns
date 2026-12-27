@@ -26,8 +26,7 @@ const checks = {
     'README.md',
     'AGENTS.md',
     'CONTRIBUTING.md',
-    '.changeset/**',
-    'oss.json',
+    'naus.json',
   ],
 };
 
