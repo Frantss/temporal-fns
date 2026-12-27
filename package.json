@@ -1,7 +1,7 @@
 {
   "name": "@frantss/temporal-fns",
   "license": "MIT",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "description": "Date-first utilities for Temporal values",
   "repository": {
