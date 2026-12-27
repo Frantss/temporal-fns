@@ -34,7 +34,12 @@ export default defineWorkflow('ci', {
   on: [pullRequest({ branches: ['main'] }), push({ branches: ['main'] })],
 }).job('verify', {
   size: 'small',
-  egress: ['registry.npmjs.org', 'github.com', 'release-assets.githubusercontent.com'],
+  egress: [
+    'nodejs.org',
+    'registry.npmjs.org',
+    'github.com',
+    'release-assets.githubusercontent.com',
+  ],
   steps: [
     setup.node(),
     setup.pnpm(),
